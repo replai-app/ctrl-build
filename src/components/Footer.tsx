@@ -49,7 +49,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="font-['SpaceMono'] text-sm">
             <p className="mb-4 font-bold uppercase">CTRL — BUILD</p>
-            <p className="mb-4 text-xs opacity-70">© 2025 SEQUENCE LABS.</p>
+            <p className="mb-4 text-xs opacity-70">© 2026 SEQUENCE LABS.</p>
             <p className="text-xs opacity-70">{currentTime}</p>
           </div>
 
